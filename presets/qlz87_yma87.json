@@ -1,0 +1,16 @@
+{
+  "name": "QLZ-87 (YMA87-35 – 100 a 500 m)",
+  "mode": "qlz87",
+  "label": "QLZ-87 (YMA87-35)",
+  "reticle_color": "#ef4444",
+  "px_per_mil": 3.4,
+  "zero_range_m": 0,
+  "max_range_hundreds": 5,
+  "show_half_ticks": true,
+  "show_windage": true,
+  "show_numbers": true,
+  "offset_x": 0,
+  "offset_y": 0,
+  "muzzle_velocity": 190.0,
+  "gravity_scale": 1.0
+}

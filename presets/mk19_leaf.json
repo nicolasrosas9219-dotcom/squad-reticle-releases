@@ -1,0 +1,16 @@
+{
+  "name": "Mk19 (Leaf Sight – 235 m/s, g×1)",
+  "mode": "mk19_leaf",
+  "label": "Mk19 (Leaf Sight)",
+  "reticle_color": "#f8fafc",
+  "px_per_mil": 3.4,
+  "zero_range_m": 0,
+  "max_range_hundreds": 8,
+  "show_half_ticks": true,
+  "show_windage": true,
+  "show_numbers": true,
+  "offset_x": 0,
+  "offset_y": 0,
+  "muzzle_velocity": 235.0,
+  "gravity_scale": 1.0
+}

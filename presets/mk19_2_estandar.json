@@ -1,0 +1,20 @@
+{
+  "weapon": "Mk19 (235 m/s, g×1)",
+  "config_name": "Estándar – 100 a 800 m",
+  "order": 2,
+  "mode": "mk19_leaf",
+  "label": "Mk19 (800m)",
+  "reticle_color": "#f8fafc",
+  "px_per_mil": 3.4,
+  "zero_range_m": 0,
+  "max_range_hundreds": 8,
+  "show_half_ticks": true,
+  "show_windage": true,
+  "show_numbers": true,
+  "offset_x": 0,
+  "offset_y": 0,
+  "muzzle_velocity": 235.0,
+  "gravity_scale": 1.0,
+  "weapon_en": "Mk19 (235 m/s, g×1)",
+  "config_name_en": "Standard – 100 to 800 m"
+}

@@ -1,0 +1,20 @@
+{
+  "weapon": "AGS-17 (185 m/s, g×1.8)",
+  "config_name": "Corta – 100 a 400 m",
+  "order": 3,
+  "mode": "pag17",
+  "label": "AGS-17 (400m)",
+  "reticle_color": "#ef4444",
+  "px_per_mil": 3.4,
+  "zero_range_m": 0,
+  "max_range_hundreds": 4,
+  "show_half_ticks": true,
+  "show_windage": true,
+  "show_numbers": true,
+  "offset_x": 0,
+  "offset_y": 0,
+  "muzzle_velocity": 185.0,
+  "gravity_scale": 1.8,
+  "weapon_en": "AGS-17 (185 m/s, g×1.8)",
+  "config_name_en": "Short – 100 to 400 m"
+}

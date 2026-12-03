@@ -1,0 +1,20 @@
+{
+  "weapon": "Mk19 (235 m/s, g×1)",
+  "config_name": "Extensa – 100 a 1000 m",
+  "order": 1,
+  "mode": "mk19_leaf",
+  "label": "Mk19 (1000m)",
+  "reticle_color": "#f8fafc",
+  "px_per_mil": 3.1,
+  "zero_range_m": 0,
+  "max_range_hundreds": 10,
+  "show_half_ticks": true,
+  "show_windage": true,
+  "show_numbers": true,
+  "offset_x": 0,
+  "offset_y": 0,
+  "muzzle_velocity": 235.0,
+  "gravity_scale": 1.0,
+  "weapon_en": "Mk19 (235 m/s, g×1)",
+  "config_name_en": "Extended – 100 to 1000 m"
+}

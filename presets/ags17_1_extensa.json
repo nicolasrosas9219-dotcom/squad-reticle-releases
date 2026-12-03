@@ -1,0 +1,20 @@
+{
+  "weapon": "AGS-17 (185 m/s, g×1.8)",
+  "config_name": "Extensa – 100 a 900 m",
+  "order": 1,
+  "mode": "pag17",
+  "label": "AGS-17 (900m)",
+  "reticle_color": "#ef4444",
+  "px_per_mil": 2.9,
+  "zero_range_m": 0,
+  "max_range_hundreds": 9,
+  "show_half_ticks": true,
+  "show_windage": true,
+  "show_numbers": true,
+  "offset_x": 0,
+  "offset_y": 0,
+  "muzzle_velocity": 185.0,
+  "gravity_scale": 1.8,
+  "weapon_en": "AGS-17 (185 m/s, g×1.8)",
+  "config_name_en": "Extended – 100 to 900 m"
+}
