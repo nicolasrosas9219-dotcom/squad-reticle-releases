@@ -1,8 +1,8 @@
 {
-  "app_version": "0.4.0",
+  "app_version": "0.5.0",
   "data_version": 1,
   "release_url": "https://github.com/nicolasrosas9219-dotcom/squad-reticle-releases/releases/latest",
-  "notes": "Versión inicial con perfiles de AGS-17, Mk19 y QLZ-87.",
+  "notes": "Selector de pantalla multimonitor - multi-monitor screen selector.",
   "presets": [
     {
       "filename": "qlz87_1_extensa.json",
